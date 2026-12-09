@@ -1,0 +1,30 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+client/.env.local
+client/README.md
+client/AGENTS.md
+backend/backend/src/main/resources/application-local.properties
+
+# Generated output and dependencies
+client/node_modules/
+client/.next/
+client/out/
+client/coverage/
+client/*.tsbuildinfo
+backend/backend/target/
+backend/backend/.mvn/wrapper/maven-wrapper.jar
+
+# Local IDE and OS files
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
+
+# Deployment bundle generated for manual upload
+devpilot-backend-eb.zip
+
+# Nested client Git metadata; this project is published from the monorepo root
+client/.git/
